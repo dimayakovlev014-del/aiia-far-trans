@@ -56,5 +56,6 @@
     }
   },
   "encoder_evaluator_confirmed": true,
-  "official_llm_ranker_status": "pending"
+  "official_llm_ranker_status": "1000 prompts prepared in official order; inference and score pending",
+  "official_ranker_prompts_sha256": "8b58864477e8db3c57f433568f3d74f2c2195ea741f20264fde98d0cc888b59b"
 }

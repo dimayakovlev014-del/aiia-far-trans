@@ -1,0 +1,112 @@
+{
+  "scope": "June development only; same initial order and locked prefix",
+  "run": {
+    "users": 100,
+    "valid": 21,
+    "fallback": 70,
+    "skipped": 9,
+    "repairs": 21,
+    "calls": 91,
+    "generated": 91,
+    "elapsed_seconds": 319.506803333,
+    "input_sha256": "514eb8a45a3f0b69325d38bda907d6b5553cf4eb3d250b02ec623c237fef5549",
+    "sample": "june_teaching",
+    "mode": "qwen",
+    "model": {
+      "repository": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+      "filename": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "bytes": 491400032,
+      "license": "apache-2.0",
+      "source_tree": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/tree/9217f5db79a29953eb74d5343926648285ec7e67",
+      "download_seconds": 56.913169375,
+      "choice_reason": "User selected a smaller open-weight model after measured network delays made the proposed 3B download impractical. No 3B inference was run.",
+      "configured_context": 8192,
+      "context_note": "Fixed conservative 8192-token budget. Official card states 32768; actual GGUF training context is recorded by the loaded backend."
+    },
+    "decoding_sha256": "cc4eb5dee0e8f7d6ecb47487a9be314305a98f2c455113020ca4c869a3067195",
+    "development_metrics": {
+      "latest_buy_item_cf_fill": {
+        "users": 100,
+        "nonempty_truth_users": 11,
+        "empty_truth_users": 89,
+        "ndcg_at_10": 0.03272264978764907,
+        "ndcg_at_10_nonempty": 0.29747863443317335
+      },
+      "latest_buy_item_cf_qwen_fill": {
+        "users": 100,
+        "nonempty_truth_users": 11,
+        "empty_truth_users": 89,
+        "ndcg_at_10": 0.029389316454315733,
+        "ndcg_at_10_nonempty": 0.267175604130143
+      }
+    },
+    "paired_development": {
+      "changed": 18,
+      "wins": 0,
+      "losses": 1,
+      "mean_delta": -0.003333333333333333
+    }
+  },
+  "verified_comparison": {
+    "scope": "development only",
+    "sample": "june_teaching",
+    "method": "latest_buy_item_cf_qwen_fill",
+    "input_sha256": "514eb8a45a3f0b69325d38bda907d6b5553cf4eb3d250b02ec623c237fef5549",
+    "predictions_sha256": "073aa84cdc3d7d8074f53f104a8b2aa771561ad40e0aa18703a39f0fa21ed5ed",
+    "all_users": {
+      "initial_order": {
+        "users": 100,
+        "nonempty_truth_users": 11,
+        "empty_truth_users": 89,
+        "ndcg_at_10": 0.03272264978764907,
+        "ndcg_at_10_nonempty": 0.29747863443317335
+      },
+      "evaluated": {
+        "users": 100,
+        "nonempty_truth_users": 11,
+        "empty_truth_users": 89,
+        "ndcg_at_10": 0.029389316454315733,
+        "ndcg_at_10_nonempty": 0.267175604130143
+      }
+    },
+    "short_history": {
+      "initial_order": {
+        "users": 63,
+        "nonempty_truth_users": 1,
+        "empty_truth_users": 62,
+        "ndcg_at_10": 0.007936507936507936,
+        "ndcg_at_10_nonempty": 0.5
+      },
+      "evaluated": {
+        "users": 63,
+        "nonempty_truth_users": 1,
+        "empty_truth_users": 62,
+        "ndcg_at_10": 0.007936507936507936,
+        "ndcg_at_10_nonempty": 0.5
+      }
+    },
+    "paired": {
+      "mean_delta": -0.003333333333333333,
+      "changed_lists": 18,
+      "wins": 0,
+      "losses": 1
+    }
+  },
+  "fallback_reasons": {
+    "Expected exactly the requested number of distinct allowed aliases": 50,
+    "Expecting value: line 1 column 1 (char 0)": 20
+  },
+  "failure_case": {
+    "development_line": 56,
+    "eligible_positives": 1,
+    "control_relevant_ranks": [
+      7
+    ],
+    "llm_relevant_ranks": [],
+    "delta": -0.3333333333333333,
+    "used_fallback": false
+  },
+  "comparison_note": "Local 0.5B generative fill test; the instructor Ranker and pointwise rankers are different models."
+}
