@@ -1,0 +1,60 @@
+{
+  "scope": "Instructor references on the official AVITO protocol; independent cached Encoder replay. No AIIA method scored on the official cohort.",
+  "protocol_sha256": "ed65b0fe223f6c0821d98e7a6bd4fa2cc419d1485d69bab4c49b090348e84b76",
+  "predictions_sha256": "9e09dd3aafd60b43f393a7315a6683ef9841fed3b176f09ce1eb768d81fea4c6",
+  "encoder_runtime": {
+    "model": "Qwen/Qwen3-1.7B",
+    "resolved_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "source": "cached_asset_rewrites",
+    "asset_rewrites_sha256": "a5dd04b7e311cf2785970a86ab9f1defab02f92797b26a9f458f02a2d91b4e32",
+    "new_calls": 0,
+    "asset_count": 785
+  },
+  "encoder_failures": 0,
+  "methods": {
+    "cbf": {
+      "users": 1000,
+      "nonempty_truth_users": 149,
+      "empty_truth_users": 851,
+      "ndcg_at_10": 0.032076021988597575,
+      "ndcg_at_10_nonempty": 0.21527531535971525
+    },
+    "latest_buy": {
+      "users": 1000,
+      "nonempty_truth_users": 149,
+      "empty_truth_users": 851,
+      "ndcg_at_10": 0.06558024052531938,
+      "ndcg_at_10_nonempty": 0.4401358424518079
+    },
+    "latest_buy_or_sell": {
+      "users": 1000,
+      "nonempty_truth_users": 149,
+      "empty_truth_users": 851,
+      "ndcg_at_10": 0.06426977017007388,
+      "ndcg_at_10_nonempty": 0.43134073939646894
+    },
+    "latest_llm_encoder_fill": {
+      "users": 1000,
+      "nonempty_truth_users": 149,
+      "empty_truth_users": 851,
+      "ndcg_at_10": 0.06525523165570854,
+      "ndcg_at_10_nonempty": 0.43795457487052714
+    },
+    "latest_original_text_fill": {
+      "users": 1000,
+      "nonempty_truth_users": 149,
+      "empty_truth_users": 851,
+      "ndcg_at_10": 0.06569308303093623,
+      "ndcg_at_10_nonempty": 0.44089317470427
+    },
+    "popularity": {
+      "users": 1000,
+      "nonempty_truth_users": 149,
+      "empty_truth_users": 851,
+      "ndcg_at_10": 0.020800467154009163,
+      "ndcg_at_10_nonempty": 0.13960045069804808
+    }
+  },
+  "encoder_evaluator_confirmed": true,
+  "official_llm_ranker_status": "pending"
+}

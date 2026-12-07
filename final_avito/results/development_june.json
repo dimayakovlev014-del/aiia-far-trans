@@ -1,0 +1,203 @@
+{
+  "scope": "development only; official outcomes not evaluated",
+  "sample": "june_teaching",
+  "cutoff": "2021-06-01",
+  "end_exclusive": "2021-07-01",
+  "eligible_assets": 767,
+  "repeat_purchases_allowed": true,
+  "user_order_sha256": "6eb9d8fc398863fe5a8166e95bc96ed13ba008a62174c1e9440aaa85c52f649d",
+  "excluded_rows": {
+    "reconstructed_initial_position_rows": 38019
+  },
+  "metrics": {
+    "popularity": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.028590012799467636,
+      "ndcg_at_10_nonempty": 0.25990920726788763
+    },
+    "cbf": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.02010001173607857,
+      "ndcg_at_10_nonempty": 0.18272737941889608
+    },
+    "latest_buy": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.027722649787649066,
+      "ndcg_at_10_nonempty": 0.2520240889786279
+    },
+    "latest_buy_or_sell": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.02710704869390403,
+      "ndcg_at_10_nonempty": 0.24642771539912756
+    },
+    "item_cf": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.03990736128211043,
+      "ndcg_at_10_nonempty": 0.36279419347373115
+    },
+    "association": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.03543698483765359,
+      "ndcg_at_10_nonempty": 0.32215440761503267
+    },
+    "latest_buy_cbf_fill": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.024389316454315732,
+      "ndcg_at_10_nonempty": 0.22172105867559758
+    },
+    "latest_buy_item_cf_fill": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.03272264978764907,
+      "ndcg_at_10_nonempty": 0.29747863443317335
+    },
+    "latest_buy_association_fill": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.03159117785999448,
+      "ndcg_at_10_nonempty": 0.2871925259999499
+    }
+  },
+  "short_history_metrics": {
+    "popularity": {
+      "users": 63,
+      "nonempty_truth_users": 1,
+      "empty_truth_users": 62,
+      "ndcg_at_10": 0.0,
+      "ndcg_at_10_nonempty": 0.0
+    },
+    "cbf": {
+      "users": 63,
+      "nonempty_truth_users": 1,
+      "empty_truth_users": 62,
+      "ndcg_at_10": 0.0,
+      "ndcg_at_10_nonempty": 0.0
+    },
+    "latest_buy": {
+      "users": 63,
+      "nonempty_truth_users": 1,
+      "empty_truth_users": 62,
+      "ndcg_at_10": 0.0,
+      "ndcg_at_10_nonempty": 0.0
+    },
+    "latest_buy_or_sell": {
+      "users": 63,
+      "nonempty_truth_users": 1,
+      "empty_truth_users": 62,
+      "ndcg_at_10": 0.0,
+      "ndcg_at_10_nonempty": 0.0
+    },
+    "item_cf": {
+      "users": 63,
+      "nonempty_truth_users": 1,
+      "empty_truth_users": 62,
+      "ndcg_at_10": 0.007936507936507936,
+      "ndcg_at_10_nonempty": 0.5
+    },
+    "association": {
+      "users": 63,
+      "nonempty_truth_users": 1,
+      "empty_truth_users": 62,
+      "ndcg_at_10": 0.006140520749754629,
+      "ndcg_at_10_nonempty": 0.38685280723454163
+    },
+    "latest_buy_cbf_fill": {
+      "users": 63,
+      "nonempty_truth_users": 1,
+      "empty_truth_users": 62,
+      "ndcg_at_10": 0.0,
+      "ndcg_at_10_nonempty": 0.0
+    },
+    "latest_buy_item_cf_fill": {
+      "users": 63,
+      "nonempty_truth_users": 1,
+      "empty_truth_users": 62,
+      "ndcg_at_10": 0.007936507936507936,
+      "ndcg_at_10_nonempty": 0.5
+    },
+    "latest_buy_association_fill": {
+      "users": 63,
+      "nonempty_truth_users": 1,
+      "empty_truth_users": 62,
+      "ndcg_at_10": 0.006140520749754629,
+      "ndcg_at_10_nonempty": 0.38685280723454163
+    }
+  },
+  "recall_at_50": {
+    "cbf": {
+      "nonempty_users": 11,
+      "users_with_retrieved_positive": 6,
+      "retrieved_positives": 6,
+      "total_positives": 18,
+      "micro_recall_at_50": 0.3333333333333333
+    },
+    "item_cf": {
+      "nonempty_users": 11,
+      "users_with_retrieved_positive": 11,
+      "retrieved_positives": 18,
+      "total_positives": 18,
+      "micro_recall_at_50": 1.0
+    },
+    "association": {
+      "nonempty_users": 11,
+      "users_with_retrieved_positive": 11,
+      "retrieved_positives": 18,
+      "total_positives": 18,
+      "micro_recall_at_50": 1.0
+    },
+    "latest_buy_cbf": {
+      "nonempty_users": 11,
+      "users_with_retrieved_positive": 6,
+      "retrieved_positives": 9,
+      "total_positives": 18,
+      "micro_recall_at_50": 0.5
+    },
+    "latest_buy_item_cf": {
+      "nonempty_users": 11,
+      "users_with_retrieved_positive": 11,
+      "retrieved_positives": 18,
+      "total_positives": 18,
+      "micro_recall_at_50": 1.0
+    },
+    "latest_buy_association": {
+      "nonempty_users": 11,
+      "users_with_retrieved_positive": 11,
+      "retrieved_positives": 18,
+      "total_positives": 18,
+      "micro_recall_at_50": 1.0
+    }
+  },
+  "latest_buy_item_cf_fill_diagnostic": {
+    "users_with_open_slots": 91,
+    "nonempty_users_with_open_slots": 6,
+    "oracle_with_locked_prefix": {
+      "users": 100,
+      "nonempty_truth_users": 11,
+      "empty_truth_users": 89,
+      "ndcg_at_10": 0.03659117785999448,
+      "ndcg_at_10_nonempty": 0.3326470714544953
+    }
+  },
+  "seconds": {
+    "data_preparation": 3.7755161660024896,
+    "classical_generation": 0.13580391596769914,
+    "co_buy_fit": 0.026579791971016675,
+    "additional_generation_and_validation": 0.06370266602607444
+  }
+}

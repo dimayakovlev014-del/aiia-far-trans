@@ -1,0 +1,21 @@
+{
+  "scope": "development only",
+  "selection": "Choose warm users from pre-cutoff histories only; exclude the official AVITO IDs. July additionally excludes the June sample.",
+  "datasets": {
+    "june_teaching": {
+      "cutoff": "2021-06-01",
+      "horizon_days": 30,
+      "users": 100,
+      "hash_prefix": "42:"
+    },
+    "july_holdout": {
+      "cutoff": "2021-07-01",
+      "horizon_days": 60,
+      "users": 500,
+      "hash_prefix": "AIIA:dev:42:"
+    }
+  },
+  "association_shrinkage": 10,
+  "candidate_count": 50,
+  "short_history_distinct_assets_max": 3
+}

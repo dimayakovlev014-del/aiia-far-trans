@@ -1,0 +1,203 @@
+{
+  "scope": "development only; official outcomes not evaluated",
+  "sample": "july_holdout",
+  "cutoff": "2021-07-01",
+  "end_exclusive": "2021-08-30",
+  "eligible_assets": 774,
+  "repeat_purchases_allowed": true,
+  "user_order_sha256": "8170cd9099f2d6687c553bc59124526c6a8af9806108acdc7c1f875c70af01ee",
+  "excluded_rows": {
+    "reconstructed_initial_position_rows": 38019
+  },
+  "metrics": {
+    "popularity": {
+      "users": 500,
+      "nonempty_truth_users": 73,
+      "empty_truth_users": 427,
+      "ndcg_at_10": 0.03433519251269542,
+      "ndcg_at_10_nonempty": 0.23517255145681795
+    },
+    "cbf": {
+      "users": 500,
+      "nonempty_truth_users": 73,
+      "empty_truth_users": 427,
+      "ndcg_at_10": 0.04867863408003941,
+      "ndcg_at_10_nonempty": 0.33341530191807817
+    },
+    "latest_buy": {
+      "users": 500,
+      "nonempty_truth_users": 73,
+      "empty_truth_users": 427,
+      "ndcg_at_10": 0.0743744352338418,
+      "ndcg_at_10_nonempty": 0.5094139399578205
+    },
+    "latest_buy_or_sell": {
+      "users": 500,
+      "nonempty_truth_users": 73,
+      "empty_truth_users": 427,
+      "ndcg_at_10": 0.07089157397413208,
+      "ndcg_at_10_nonempty": 0.48555872585021975
+    },
+    "item_cf": {
+      "users": 500,
+      "nonempty_truth_users": 73,
+      "empty_truth_users": 427,
+      "ndcg_at_10": 0.06774991420405076,
+      "ndcg_at_10_nonempty": 0.46404050824692294
+    },
+    "association": {
+      "users": 500,
+      "nonempty_truth_users": 73,
+      "empty_truth_users": 427,
+      "ndcg_at_10": 0.056345530132067986,
+      "ndcg_at_10_nonempty": 0.38592828857580813
+    },
+    "latest_buy_cbf_fill": {
+      "users": 500,
+      "nonempty_truth_users": 73,
+      "empty_truth_users": 427,
+      "ndcg_at_10": 0.07428265875511966,
+      "ndcg_at_10_nonempty": 0.5087853339391758
+    },
+    "latest_buy_item_cf_fill": {
+      "users": 500,
+      "nonempty_truth_users": 73,
+      "empty_truth_users": 427,
+      "ndcg_at_10": 0.07619220270519682,
+      "ndcg_at_10_nonempty": 0.5218644020903892
+    },
+    "latest_buy_association_fill": {
+      "users": 500,
+      "nonempty_truth_users": 73,
+      "empty_truth_users": 427,
+      "ndcg_at_10": 0.07558349464004904,
+      "ndcg_at_10_nonempty": 0.5176951687674591
+    }
+  },
+  "short_history_metrics": {
+    "popularity": {
+      "users": 347,
+      "nonempty_truth_users": 24,
+      "empty_truth_users": 323,
+      "ndcg_at_10": 0.015864321329929335,
+      "ndcg_at_10_nonempty": 0.2293716458952283
+    },
+    "cbf": {
+      "users": 347,
+      "nonempty_truth_users": 24,
+      "empty_truth_users": 323,
+      "ndcg_at_10": 0.034530260304133954,
+      "ndcg_at_10_nonempty": 0.4992500135639368
+    },
+    "latest_buy": {
+      "users": 347,
+      "nonempty_truth_users": 24,
+      "empty_truth_users": 323,
+      "ndcg_at_10": 0.0396372979160264,
+      "ndcg_at_10_nonempty": 0.5730892657025484
+    },
+    "latest_buy_or_sell": {
+      "users": 347,
+      "nonempty_truth_users": 24,
+      "empty_truth_users": 323,
+      "ndcg_at_10": 0.0396372979160264,
+      "ndcg_at_10_nonempty": 0.5730892657025484
+    },
+    "item_cf": {
+      "users": 347,
+      "nonempty_truth_users": 24,
+      "empty_truth_users": 323,
+      "ndcg_at_10": 0.0371981971693663,
+      "ndcg_at_10_nonempty": 0.5378239340737544
+    },
+    "association": {
+      "users": 347,
+      "nonempty_truth_users": 24,
+      "empty_truth_users": 323,
+      "ndcg_at_10": 0.03617062866046422,
+      "ndcg_at_10_nonempty": 0.5229670060492119
+    },
+    "latest_buy_cbf_fill": {
+      "users": 347,
+      "nonempty_truth_users": 24,
+      "empty_truth_users": 323,
+      "ndcg_at_10": 0.0385959344689175,
+      "ndcg_at_10_nonempty": 0.5580328858630988
+    },
+    "latest_buy_item_cf_fill": {
+      "users": 347,
+      "nonempty_truth_users": 24,
+      "empty_truth_users": 323,
+      "ndcg_at_10": 0.04182992840650067,
+      "ndcg_at_10_nonempty": 0.6047910482106555
+    },
+    "latest_buy_association_fill": {
+      "users": 347,
+      "nonempty_truth_users": 24,
+      "empty_truth_users": 323,
+      "ndcg_at_10": 0.04137945844370253,
+      "ndcg_at_10_nonempty": 0.5982780033318656
+    }
+  },
+  "recall_at_50": {
+    "cbf": {
+      "nonempty_users": 73,
+      "users_with_retrieved_positive": 50,
+      "retrieved_positives": 67,
+      "total_positives": 199,
+      "micro_recall_at_50": 0.33668341708542715
+    },
+    "item_cf": {
+      "nonempty_users": 73,
+      "users_with_retrieved_positive": 68,
+      "retrieved_positives": 164,
+      "total_positives": 199,
+      "micro_recall_at_50": 0.8241206030150754
+    },
+    "association": {
+      "nonempty_users": 73,
+      "users_with_retrieved_positive": 68,
+      "retrieved_positives": 165,
+      "total_positives": 199,
+      "micro_recall_at_50": 0.8291457286432161
+    },
+    "latest_buy_cbf": {
+      "nonempty_users": 73,
+      "users_with_retrieved_positive": 58,
+      "retrieved_positives": 112,
+      "total_positives": 199,
+      "micro_recall_at_50": 0.5628140703517588
+    },
+    "latest_buy_item_cf": {
+      "nonempty_users": 73,
+      "users_with_retrieved_positive": 68,
+      "retrieved_positives": 170,
+      "total_positives": 199,
+      "micro_recall_at_50": 0.8542713567839196
+    },
+    "latest_buy_association": {
+      "nonempty_users": 73,
+      "users_with_retrieved_positive": 68,
+      "retrieved_positives": 167,
+      "total_positives": 199,
+      "micro_recall_at_50": 0.8391959798994975
+    }
+  },
+  "latest_buy_item_cf_fill_diagnostic": {
+    "users_with_open_slots": 464,
+    "nonempty_users_with_open_slots": 48,
+    "oracle_with_locked_prefix": {
+      "users": 500,
+      "nonempty_truth_users": 73,
+      "empty_truth_users": 427,
+      "ndcg_at_10": 0.08628725758320271,
+      "ndcg_at_10_nonempty": 0.5910086135835803
+    }
+  },
+  "seconds": {
+    "data_preparation": 3.153128915990237,
+    "classical_generation": 0.6412788330344483,
+    "co_buy_fit": 0.028122832998633385,
+    "additional_generation_and_validation": 0.318933125003241
+  }
+}
