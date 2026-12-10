@@ -1,0 +1,9 @@
+{
+  "all_22001_prompt_requests_match_measured_run": true,
+  "identity_identical_except_relocated_source_hash": true,
+  "measured_source_sha256": "dc1d650187e4cf99d6da557295b6bea2cc1b4d1c5613bb2db62222dcbd440cab",
+  "published_source_sha256": "224e9096c21603feb8e7fb81431fce4679fe8f895232c2ea241dd24e1da97283",
+  "requests_sha256": "517fcad6a9030c36fa314b457079a961e7af5bb2b629ce0520d5d18e98fa17ee",
+  "syntax_checked": true,
+  "inference_rerun": false
+}

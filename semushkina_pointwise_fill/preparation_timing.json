@@ -1,0 +1,12 @@
+{
+  "task_preparation_start_utc": "2026-12-10T08:14:12.237962+00:00",
+  "full_launch_utc": "2026-12-10T08:21:52.789302+00:00",
+  "setup_and_adaptation_elapsed_seconds": 460.55134201049805,
+  "smoke": {
+    "inference_seconds": 30.069169872999996,
+    "saved_pairs": 146,
+    "preparation_seconds": 4.332950125,
+    "projected_full_inference_seconds": 4531.176755999129
+  },
+  "setup_timing_scope": "Elapsed from first archive extraction to full launch, including environment setup, source inspection/adaptation, diagnosis and smoke; not pure computation."
+}

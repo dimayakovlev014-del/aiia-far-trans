@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "inputs": true,
+    "transactions.csv": true,
+    "asset_information.csv": true,
+    "customer_information.csv": true,
+    "close_prices.csv": true,
+    "config": true,
+    "fill_pipeline": true,
+    "official_users": true
+  },
+  "users": 500,
+  "open_users": 464,
+  "skipped": 36,
+  "pairs": 22001
+}

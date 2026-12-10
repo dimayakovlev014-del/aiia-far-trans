@@ -1,0 +1,8 @@
+work/
+checkpoints/
+outputs/
+__pycache__/
+*.sqlite*
+smoke.json
+recovery_verified.json
+smoke_predictions.csv
