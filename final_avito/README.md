@@ -55,6 +55,6 @@ $PY final_avito/src/validate_predictions.py --data-dir "$DATA" \
 
 The example above serves the classical matched control. Use `--mode qwen` with the HW8 inference Python for the local Qwen variant if the team chooses it. For another ranker, export one complete CSV based on the same frozen inputs and run the validator.
 
-Run the supplied four classical baselines, cached Encoder and supplied Ranker using the exact commands in `AVITO_Final_Defence_Instructions.md`. The supplied Ranker has no precomputed result. Run the instructor's `avito_final_evaluate.py` on the selected final CSV after the method is fixed. Keep its metric output and the exact CSV hash for the paper.
+Run the supplied four classical baselines, cached Encoder and supplied Ranker using the exact commands in `AVITO_Final_Defence_Instructions.md`. The supplied Ranker run is complete and verified. See the [Ranker audit](results/final_submission/supplied_ranker_audit.json) for the official evaluation and fallback counts. Run the instructor's `avito_final_evaluate.py` on the selected final CSV after the method is fixed. Keep its metric output and the exact CSV hash for the paper.
 
 Raw sources, user files, per-user candidates and predictions, prompts, generated responses, model weights and local environments stay out of the public repo. Submit the final CSV through SmartLMS together with the team paper and reproducible code reference.
