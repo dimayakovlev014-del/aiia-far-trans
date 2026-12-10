@@ -1,0 +1,18 @@
+{
+  "date_msk": "2026-12-10",
+  "selection_evidence": "Dmitry confirmed the team's choice before official scoring. Selection is based on July development evidence; the official CSV was format checked without evaluating labels.",
+  "selected_method": "latest_buy_item_cf_fill",
+  "method_label": "Latest Buy + item-item CF",
+  "code_commit": "b51b442800279a930f6ade0e985cc892738fe503",
+  "decision_rule": "Keep the latest distinct Buy items locked; rank the remaining positions by fixed item-item co-buyer cosine, with popularity then ISIN ties. No pointwise reranker.",
+  "development": {
+    "sample": "july_holdout",
+    "users": 500,
+    "input_sha256": "3c02fcd1c56de71f7dfca9c1048af5cc8b3a6801e426ae80385382fe928db65b",
+    "selected_method_ndcg_at_10": 0.07619220270519682,
+    "pointwise_ndcg_at_10": 0.07470748750355177,
+    "pointwise_artifact": "PR #2 at commit 70af8c45fcc34622365e23b672a2ce396aa8603f; published aggregate (raw dev CSV supplied separately by runner)"
+  },
+  "pre_scoring_predictions_sha256": "3a81f9bdfc15ccb36a8394648947f3d409b292df3a39f8f590ad0bab5691fec1",
+  "official_protocol_sha256": "ed65b0fe223f6c0821d98e7a6bd4fa2cc419d1485d69bab4c49b090348e84b76"
+}

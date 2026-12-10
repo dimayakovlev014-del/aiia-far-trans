@@ -1,0 +1,76 @@
+{
+  "reference": "Supplied AVITO LLM Ranker run by Aleksandr Selishchev; offline audit of the supplied archive",
+  "archive_sha256": "8ba757300b63b8444cb3f8c190e2e2b9a829b7c617ff5fd1a6ba078d6bec7c15",
+  "archive_predictions_sha256": "01a52821c990007070f31b7a862e07cae12150ce76095fbd1a5777f341bc33a0",
+  "protocol_sha256": "ed65b0fe223f6c0821d98e7a6bd4fa2cc419d1485d69bab4c49b090348e84b76",
+  "metrics": {
+    "llmrank": {
+      "users": 1000,
+      "nonempty_truth_users": 149,
+      "empty_truth_users": 851,
+      "ndcg_at_10": 0.033922388813111784,
+      "ndcg_at_10_nonempty": 0.22766703901417307
+    },
+    "candidate_order_first10": {
+      "users": 1000,
+      "nonempty_truth_users": 149,
+      "empty_truth_users": 851,
+      "ndcg_at_10": 0.032076021988597575,
+      "ndcg_at_10_nonempty": 0.21527531535971525
+    }
+  },
+  "delta_all_users": 0.001846366824514209,
+  "full_archive_csv": {
+    "methods": [
+      "candidate_order_first10",
+      "cbf",
+      "latest_buy",
+      "latest_buy_or_sell",
+      "llmrank",
+      "popularity"
+    ],
+    "data_rows": 60000,
+    "rows_per_method": 10000
+  },
+  "reliability": {
+    "fallback_count": 278,
+    "fallback_share": 0.278,
+    "fallback_causes": {
+      "ValueError: ISIN outside candidate set": 235,
+      "ValueError: Expected exactly ten string ISINs": 6,
+      "ValueError: Duplicate ISINs": 28,
+      "ValueError: Prompt exceeds the fixed context budget; reduce candidate/history count": 9
+    },
+    "first_reparsed_failure": {
+      "official_cohort_row": 8,
+      "reason": "ValueError: ISIN outside candidate set",
+      "used_original_order": true
+    },
+    "parser_repairs": 0
+  },
+  "runtime": {
+    "wall_seconds": 1632.57,
+    "gpu_reported_by_runner": "NVIDIA RTX 3080 Ti",
+    "backend": "cuda",
+    "torch_version": "2.8.0+cu128",
+    "transformers_version": "4.57.6",
+    "dtype": "torch.bfloat16",
+    "new_calls": 888,
+    "cache_hits": 103,
+    "context_budget_skips": 9,
+    "recorded_model_revision": null,
+    "scope": "Ranker process wall time as archived; includes cache hits, not a standardized cold run"
+  },
+  "audit": {
+    "independent_official_evaluation": true,
+    "original_order_equals_cbf_for_all_users": true,
+    "each_logged_candidate_pool_control_matches_export": 991,
+    "each_logged_raw_response_reparsed": 991,
+    "fallback_uses_original_order_count": 278,
+    "prompt_exact_matches_to_local_rebuild": 955,
+    "prompt_order_differences_to_local_rebuild": 36,
+    "no_generation_rows_with_matching_local_control": 9,
+    "no_generation_rows": 9,
+    "scope_note": "Audit scores the original CSV and validates candidate order against the archived prompt, where present. The local reconstruction is a separate Python/environment run."
+  }
+}
