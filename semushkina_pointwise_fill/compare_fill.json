@@ -1,0 +1,45 @@
+{
+  "scope": "development only",
+  "sample": "july_holdout",
+  "method": "latest_buy_item_cf_pointwise_fill",
+  "input_sha256": "3c02fcd1c56de71f7dfca9c1048af5cc8b3a6801e426ae80385382fe928db65b",
+  "predictions_sha256": "b57c1d4b3e27253de1b4a010dc3640046f00f0dee009d5df274790b0d26b8ad4",
+  "all_users": {
+    "initial_order": {
+      "users": 500,
+      "nonempty_truth_users": 73,
+      "empty_truth_users": 427,
+      "ndcg_at_10": 0.07619220270519682,
+      "ndcg_at_10_nonempty": 0.5218644020903892
+    },
+    "evaluated": {
+      "users": 500,
+      "nonempty_truth_users": 73,
+      "empty_truth_users": 427,
+      "ndcg_at_10": 0.07470748750355177,
+      "ndcg_at_10_nonempty": 0.511695119887341
+    }
+  },
+  "short_history": {
+    "initial_order": {
+      "users": 347,
+      "nonempty_truth_users": 24,
+      "empty_truth_users": 323,
+      "ndcg_at_10": 0.04182992840650067,
+      "ndcg_at_10_nonempty": 0.6047910482106555
+    },
+    "evaluated": {
+      "users": 347,
+      "nonempty_truth_users": 24,
+      "empty_truth_users": 323,
+      "ndcg_at_10": 0.04011720032194855,
+      "ndcg_at_10_nonempty": 0.5800278546548395
+    }
+  },
+  "paired": {
+    "mean_delta": -0.0014847152016450368,
+    "changed_lists": 464,
+    "wins": 1,
+    "losses": 5
+  }
+}

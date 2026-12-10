@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/dimayakovlev014-del/aiia-far-trans",
+  "team_commit": "b51b442800279a930f6ade0e985cc892738fe503",
+  "hw3_commit": "e42d7b38a9c5a840419a302a1a63935c497ee839",
+  "hw3_files_sha256": {
+    "semushkina_hw3/experiment.py": "2d260558705f3b3eae6c2cf3e2e23820c8ccacb537e7945648441c1e69e51f6e",
+    "semushkina_hw3/config.json": "c4f1ed71cfbba523aae00f3de82ac35ce85fd425ccca1410796d0ce7fb50ea54",
+    "semushkina_hw3/README.md": "cffa1f39cf49208a1a4354ff061c75aec08bfbe943696505304180711ad06635",
+    "semushkina_hw3/download.py": "c6b69bde5f46f91b17f4fca1907280c07782c08fa62f96dea61bd136a500cd54"
+  },
+  "original_hw3_unmodified": true
+}

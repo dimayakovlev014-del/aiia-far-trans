@@ -1,0 +1,16 @@
+{
+  "csv_data_rows": 5000,
+  "users": 500,
+  "methods": [
+    "latest_buy_item_cf_pointwise_fill"
+  ],
+  "saved_scores": 22001,
+  "skipped": 36,
+  "fallback": 0,
+  "fallback_reasons": {},
+  "locked_prefixes_verified": 500,
+  "score_formula_verified": true,
+  "stable_order_independently_verified": true,
+  "sqlite_integrity": "ok",
+  "predictions_sha256": "b57c1d4b3e27253de1b4a010dc3640046f00f0dee009d5df274790b0d26b8ad4"
+}

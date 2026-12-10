@@ -1,0 +1,18 @@
+{
+  "identity_hash": "97f29bd6bea3a944aafdccb5c82dbebf25dd04bdfca7c351c33cf764f715ca0a",
+  "resumed_saved_pairs": 10,
+  "same_command": true,
+  "abrupt_process_stop": true,
+  "partial_transaction_rollback": true,
+  "full_prior_records_unchanged": true,
+  "incompatible_checkpoint_rejected": [
+    "input_sha256",
+    "revision",
+    "batch_size"
+  ],
+  "csv_users": 39,
+  "locked_positions": true,
+  "skipped_control": true,
+  "stable_ties": true,
+  "fallback_control": true
+}
